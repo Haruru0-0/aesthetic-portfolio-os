@@ -22,6 +22,12 @@ const REPOS = [
   { name: "PortaGen", repo: "PortaGen", blurb: "Portfolio-OS generator", tags: ["Next.js", "Supabase"] },
   { name: "Steam Games Analysis", repo: "steam-games-analysis", blurb: "Predicting a game's audience", tags: ["Python", "Streamlit"] },
   { name: "Malware Classifier", repo: "malware-classifier", blurb: "Static malware detection with SHAP", tags: ["Python", "LightGBM"] },
+  { name: "StaffMind", repo: "staffmind", blurb: "RAG assistant for clinic staff", tags: ["n8n", "Qdrant"] },
+  { name: "ClinicMind", repo: "clinicmind", blurb: "RAG chatbot for patient questions", tags: ["n8n", "Qdrant"] },
+  { name: "LedgerLens", repo: "ledgerlens", blurb: "Retrieval over 10-K filings", tags: ["Python", "Qdrant"] },
+  { name: "Forecast Tracker", repo: "forecast-tracker", blurb: "Forecasts scored against baselines", tags: ["Python"] },
+  { name: "Data Auditor", repo: "data-auditor", blurb: "Data-quality checks and cleaning", tags: ["Python", "DuckDB"] },
+  { name: "Jalter", repo: "jalter", blurb: "Modular Discord bot", tags: ["Node.js", "discord.js"] },
 ]
 
 const focusRing = "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--cute-text)]"

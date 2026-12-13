@@ -30,6 +30,12 @@ import notionCraft from "@/assets/projects/NotionCraft-Ai.webp"
 import portagen from "@/assets/projects/Portagen.webp"
 import steamGamesAnalysis from "@/assets/projects/SteamGamesAnalysis.webp"
 import malwareClassifier from "@/assets/projects/MalwareClassifier.webp"
+import staffMind from "@/assets/projects/StaffMind.webp"
+import clinicMind from "@/assets/projects/ClinicMind.webp"
+import ledgerLens from "@/assets/projects/LedgerLens.webp"
+import forecastTracker from "@/assets/projects/ForecastTracker.webp"
+import jalter from "@/assets/projects/Jalter.webp"
+import dataAuditor from "@/assets/projects/DataAuditor.webp"
 import { createAutoplay } from "@/lib/autoplay"
 
 export default function Projects({ windowWidth }: { windowWidth?: number }) {
@@ -135,6 +141,60 @@ export default function Projects({ windowWidth }: { windowWidth?: number }) {
       tags: ["Python", "LightGBM", "SHAP", "Streamlit"],
       demoUrl: "https://malware-classifier-h.streamlit.app",
       githubUrl: "https://github.com/Haruru0-0/malware-classifier",
+    },
+    {
+      id: 8,
+      title: "StaffMind",
+      description: "A RAG assistant for the staff of a fictional dental clinic. It stays in sync with a Google Drive folder, searches by department and reranks results before answering.",
+      image: staffMind,
+      tags: ["n8n", "Qdrant", "Gemini", "Cohere"],
+      demoUrl: undefined,
+      githubUrl: "https://github.com/Haruru0-0/staffmind",
+    },
+    {
+      id: 9,
+      title: "ClinicMind",
+      description: "A RAG chatbot that answers patient questions for a fictional dental clinic and names the file each answer came from.",
+      image: clinicMind,
+      tags: ["n8n", "Qdrant", "Gemini"],
+      demoUrl: undefined,
+      githubUrl: "https://github.com/Haruru0-0/clinicmind",
+    },
+    {
+      id: 10,
+      title: "LedgerLens",
+      description: "Retrieval over SEC 10-K filings for ten large US companies, with hybrid search, reranking and a 100-question test set. The agent and app are still in progress.",
+      image: ledgerLens,
+      tags: ["Python", "Qdrant", "DuckDB"],
+      demoUrl: undefined,
+      githubUrl: "https://github.com/Haruru0-0/ledgerlens",
+    },
+    {
+      id: 11,
+      title: "Forecast Tracker",
+      description: "A self-updating scoreboard: forecasts are published before the outcome is known, then scored against two naive baselines in an append-only record.",
+      image: forecastTracker,
+      tags: ["Python", "GitHub Actions", "GitHub Pages"],
+      demoUrl: "https://haruru0-0.github.io/forecast-tracker/",
+      githubUrl: "https://github.com/Haruru0-0/forecast-tracker",
+    },
+    {
+      id: 12,
+      title: "Jalter",
+      description: "A modular Discord bot in English, French and Arabic, where server admins turn on greetings, auto roles, embeds and more.",
+      image: jalter,
+      tags: ["Node.js", "discord.js", "Postgres"],
+      demoUrl: undefined,
+      githubUrl: "https://github.com/Haruru0-0/jalter",
+    },
+    {
+      id: 13,
+      title: "Data Auditor",
+      description: "Scans CSV and Parquet files for data-quality problems such as missing values, duplicates, type issues and outliers, with a command-line tool and a web app that can clean a copy of the file.",
+      image: dataAuditor,
+      tags: ["Python", "DuckDB", "FastAPI", "React"],
+      demoUrl: undefined,
+      githubUrl: "https://github.com/Haruru0-0/data-auditor",
     },
   ]
 
@@ -291,11 +351,13 @@ export default function Projects({ windowWidth }: { windowWidth?: number }) {
                       </DropdownMenuContent>
                     </DropdownMenu>
                   )}
-                  <Button size="sm" className="flex-1 border-2 border-[var(--cute-text)] rounded-none bg-[var(--cute-text)] text-[var(--cute-on-text)] hover:bg-[var(--cute-text)]/90" asChild>
-                    <a href={project.demoUrl} target="_blank" rel="noopener noreferrer">
-                      <ExternalLink className="mr-2 h-4 w-4" /> Demo
-                    </a>
-                  </Button>
+                  {project.demoUrl && (
+                    <Button size="sm" className="flex-1 border-2 border-[var(--cute-text)] rounded-none bg-[var(--cute-text)] text-[var(--cute-on-text)] hover:bg-[var(--cute-text)]/90" asChild>
+                      <a href={project.demoUrl} target="_blank" rel="noopener noreferrer">
+                        <ExternalLink className="mr-2 h-4 w-4" /> Demo
+                      </a>
+                    </Button>
+                  )}
                 </div>
               </CardFooter>
             </MagicCard>
